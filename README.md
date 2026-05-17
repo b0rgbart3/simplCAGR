@@ -1,5 +1,7 @@
 # simplCAGR
 
+![simplCAGR Screenshot](src/assets/screenshot.jpg)
+
 ## Getting Started
 
 ```bash
